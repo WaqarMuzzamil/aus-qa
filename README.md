@@ -38,19 +38,19 @@ npx playwright install
 
 ## Running Tests
 
-### 1. Run All Playwright Tests
+### 1. Specify user credentials in config.ts file
+You need to provide candidate and recruiter login credentials in config.ts file before running tests
+
+### 2. Run All Playwright Tests
 To execute all tests in the project, run:
 
 ```sh
 npx playwright test tests/
 ```
 
-### 2. Run a Specific Test File
+### 3. Run a Specific Test File
 To run a specific test file, use:
 
 ```sh
 npx playwright test tests/<TestFileName>
 ```
-
-### 4. Specify user credentials in config.ts file
-You need to provide candidate and recruiter login credentials in config.ts file before running tests
