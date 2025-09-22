@@ -16,7 +16,7 @@ Ensure you have the following installed on your machine:
 If the project is hosted on Azure Repos or GitHub, clone it using:
 
 ```sh
-git clone <repo clone url>
+git clone https://github.com/WaqarMuzzamil/aus-qa.git
 cd AUS-QA
 ```
 
