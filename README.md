@@ -1,6 +1,6 @@
-# Playwright Performance Testing with TypeScript
+# Playwright Functional Testing with TypeScript
 
-This project is a Playwright setup for automated performance testing using TypeScript.
+This project is a Playwright setup for automated functional testing using TypeScript.
 
 ## Prerequisites
 
